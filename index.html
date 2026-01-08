@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+        <title>Elevens</title>
+        <link rel = "stylesheet" href = "main.css">
+    </head>
+    <body>
+        <h1>    </h1>
+        <div id="game-board">
+            <div id="card-slots">
+                <div class="card-slot" id="slot-0" onclick="placeCard('slot-0')"></div>
+                <div class="card-slot" id="slot-1" onclick="placeCard('slot-1')"></div>
+                <div class="card-slot" id="slot-2" onclick="placeCard('slot-2')"></div>
+                <br>
+                <div class="card-slot" id="slot-3" onclick="placeCard('slot-3')"></div>
+                <div class="card-slot" id="slot-4" onclick="placeCard('slot-4')"></div>
+                <div class="card-slot" id="slot-5" onclick="placeCard('slot-5')"></div>
+                <br>
+                <div class="card-slot" id="slot-6" onclick="placeCard('slot-6')"></div>
+                <div class="card-slot" id="slot-7" onclick="placeCard('slot-7')"></div>
+                <div class="card-slot" id="slot-8" onclick="placeCard('slot-8')"></div>
+            </div>
+            <div class="draw" id="deck-area" onclick="handleDeckClick()">
+                <img id="deck-image" src="./cards/BACK.png" alt="Deck">
+            </div>
+        </div>
+        <p id="message-area"></p>
+        <script src = "main.js"></script>
+</html>
